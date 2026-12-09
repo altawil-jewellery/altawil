@@ -2,18 +2,8 @@ BEGIN:VCARD
 VERSION:3.0
 N:;مجوهرات الطويل;;;
 FN:مجوهرات الطويل
-ORG:مجوهرات الطويل
-NICKNAME:AlTawil Jewellery
+ORG:AlTawil Jewellery
 TEL;TYPE=CELL,PREF:+963936082000
-item1.TEL:+963116133393
-item1.X-ABLabel:الفرع الرئيسي
-item2.TEL:+963113117374
-item2.X-ABLabel:فرع الأوتليت
-item3.URL:https://www.instagram.com/altawil.jewellery
-item3.X-ABLabel:Instagram
-item4.URL:https://www.facebook.com/share/1CVxY2oM5j/
-item4.X-ABLabel:Facebook
-NOTE:الأفرع: مزة جبل، مشروع دمر، الصبورة
 PHOTO;ENCODING=b;TYPE=JPEG:/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwME
  BAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2w
  BDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgY
